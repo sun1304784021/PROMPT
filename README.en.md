@@ -28,6 +28,29 @@ npm run build
 npm run preview
 ```
 
+## Deploy to GitHub Pages
+
+GitHub Actions deploys automatically on every push to `master`.
+
+### First-time setup
+
+1. Open the repo: **Settings → Pages**
+2. Set **Source** to **GitHub Actions**
+3. After pushing this config, check the **Actions** tab for a successful Deploy run
+4. Site URL:
+
+```
+https://sun1304784021.github.io/PROMPT/
+```
+
+### Local build
+
+```bash
+npm run build
+```
+
+Output is in `dist/`. The Vite `base: '/PROMPT/'` must match the repository name.
+
 ## Page Structure
 
 ### Hero Phase (first 100vh)

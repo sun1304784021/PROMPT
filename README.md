@@ -28,6 +28,29 @@ npm run build
 npm run preview
 ```
 
+## 部署到 GitHub Pages
+
+仓库已配置 GitHub Actions，推送到 `master` 后会自动构建并发布。
+
+### 首次启用（只需一次）
+
+1. 打开仓库：**Settings → Pages**
+2. **Source** 选择 **GitHub Actions**
+3. 推送本次配置后，到 **Actions** 查看 Deploy 工作流是否成功
+4. 访问地址：
+
+```
+https://sun1304784021.github.io/PROMPT/
+```
+
+### 本地手动构建
+
+```bash
+npm run build
+```
+
+产物在 `dist/`，`vite.config.ts` 中的 `base: '/PROMPT/'` 与仓库名一致。
+
 ## 页面结构
 
 ### Hero 阶段（首屏 100vh）
